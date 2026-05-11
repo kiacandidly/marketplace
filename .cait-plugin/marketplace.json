@@ -1,0 +1,35 @@
+{
+    "name": "candidlyai-marketplace",
+    "description": "Candidly's plugin marketplace for internal tools and skills",
+    "owner": {
+        "name": "Candidly",
+        "email": "kia.afzali@getcandidly.com"
+    },
+    "plugins": [
+        {
+            "name": "code-guideline",
+            "source": "./plugins/code-guideline",
+            "description": "Best practices for contributing to the Cait repo"
+        },
+        {
+            "name": "skill-creator",
+            "source": "./plugins/skill-creator",
+            "description": "Create, improve, and evaluate skills with benchmarks and variance analysis"
+        },
+        {
+            "name": "frontend-design",
+            "source": "./plugins/frontend-design",
+            "description": "Generate distinctive, production-grade frontend interfaces"
+        },
+        {
+            "name": "playground",
+            "source": "./plugins/playground",
+            "description": "Create interactive HTML playgrounds with controls, live preview, and copyable prompts"
+        },
+        {
+            "name": "superpowers",
+            "source": "./plugins/superpowers",
+            "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques"
+        }
+    ]
+}
